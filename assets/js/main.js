@@ -187,4 +187,27 @@
 				}
 			});
 
+	// Ambient spotlight.
+		var $ambientGlow = $('.ambient-glow');
+
+		if ($ambientGlow.length && window.matchMedia('(pointer: fine)').matches) {
+			var spotlightFrame = null;
+			var spotlightX = window.innerWidth / 2;
+			var spotlightY = window.innerHeight / 2;
+
+			$window.on('pointermove', function(event) {
+				spotlightX = event.originalEvent.clientX;
+				spotlightY = event.originalEvent.clientY;
+
+				if (spotlightFrame)
+						return;
+
+				spotlightFrame = window.requestAnimationFrame(function() {
+						$ambientGlow[0].style.setProperty('--spotlight-x', spotlightX + 'px');
+						$ambientGlow[0].style.setProperty('--spotlight-y', spotlightY + 'px');
+						spotlightFrame = null;
+				});
+			});
+		}
+
 })(jQuery);
