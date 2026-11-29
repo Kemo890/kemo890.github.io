@@ -10,6 +10,11 @@
 		$body = $('body'),
 		$sidebar = $('#sidebar');
 
+		var $currentYear = $('#current-year');
+
+		if ($currentYear.length)
+			$currentYear.text(new Date().getFullYear());
+
 	// Breakpoints.
 		breakpoints({
 			xlarge:   [ '1281px',  '1680px' ],

@@ -4257,6 +4257,56 @@ input, select, textarea {
 		border-top: 1px solid var(--theme-border);
 	}
 
+	.portfolio-footer {
+		margin-left: 18em;
+	}
+
+		.portfolio-footer-inner {
+			align-items: center;
+			border-top: 1px solid var(--theme-border);
+			display: flex;
+			justify-content: space-between;
+			margin: 0 auto;
+			max-width: 75em;
+			padding: 2em 4em;
+			width: 100%;
+		}
+
+			.portfolio-footer-inner p {
+				margin: 0;
+			}
+
+			.portfolio-footer .back-to-top {
+				border-bottom: 1px solid var(--theme-cyan);
+				color: #dff9ff;
+				font-size: 0.9em;
+				letter-spacing: 0.08em;
+				text-transform: uppercase;
+			}
+
+			.portfolio-footer .back-to-top:hover {
+				border-bottom-color: transparent;
+			}
+
+	@media screen and (max-width: 1280px) {
+
+		.portfolio-footer {
+			margin-left: 0;
+		}
+
+	}
+
+	@media screen and (max-width: 736px) {
+
+		.portfolio-footer-inner {
+			align-items: flex-start;
+			flex-direction: column;
+			gap: 1em;
+			padding: 2em;
+		}
+
+	}
+
 		#three .features section > span {
 			display: block;
 			margin: 0 0 1.25em 0;
