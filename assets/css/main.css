@@ -3131,6 +3131,64 @@ input, select, textarea {
 
 		}
 
+/* Case Study Gallery */
+
+	.case-study-gallery {
+		align-items: center;
+		display: flex;
+		flex: 0 0 59em;
+		flex-direction: column;
+		gap: 1.5em;
+		justify-content: center;
+		padding: 3em 2em;
+		width: 59em;
+	}
+
+		.case-study-gallery .case-study-image {
+			align-items: center;
+			background: rgba(255, 255, 255, 0.08);
+			display: flex;
+			flex: 0 0 auto;
+			justify-content: center;
+			margin: 0;
+			max-width: 100%;
+			overflow: hidden;
+			width: 100%;
+		}
+
+			.case-study-gallery .case-study-image img {
+				display: block;
+				flex: 0 1 auto;
+				height: auto;
+				max-height: none;
+				max-width: 100%;
+				object-fit: contain;
+				width: 100%;
+			}
+
+	@media screen and (max-width: 980px) {
+
+		.case-study-gallery {
+			flex: none;
+			padding: 2em;
+			width: 100%;
+		}
+
+	}
+
+	@media screen and (max-width: 736px) {
+
+		.case-study-gallery {
+			padding: 1.5em 1.5em 0 1.5em;
+		}
+
+			.case-study-gallery .case-study-image,
+			.case-study-gallery .case-study-image:first-child {
+				min-height: 10em;
+			}
+
+	}
+
 /* Table */
 
 	.table-wrapper {
